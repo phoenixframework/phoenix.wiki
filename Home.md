@@ -1,0 +1,2 @@
+![](https://raw.githubusercontent.com/phoenixframework/phoenix/master/priv/static/images/phoenix-logo.png)
+> Elixir Web Framework targeting full-featured, fault tolerant applications with realtime functionality
