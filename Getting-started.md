@@ -22,10 +22,10 @@
 3. Change directory to `/path/to/scaffold/your_app`. Install dependencies and start web server
 
         mix do deps.get, compile
-        mix phoenix.start
+        mix phoenix.server
 
 
 When running in production, use protocol consolidation for increased performance:
 
        MIX_ENV=prod mix compile.protocols
-       MIX_ENV=prod PORT=4001 elixir -pa _build/prod/consolidated -S mix phoenix.start
+       MIX_ENV=prod PORT=4001 elixir -pa _build/prod/consolidated -S mix phoenix.server
